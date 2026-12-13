@@ -135,6 +135,7 @@ Stavke vremenske linije upisuju se samo u `js/zagovaranje-data.js`. Nova stavka 
 - Na liniji je u širini najviše 6 godina. Kad ih bude više, linija klizi vodoravno i otvara se na najnovijim godinama.
 - U `index.html` stoji isti sadržaj kao rezervni prikaz dok se skripta ne učita. Njega ne treba dopunjavati.
 - Ako stavka nema godinu ili tekst, preskače se, a razlog piše u konzoli preglednika (F12).
+- Nakon izmjene bilo kojeg CSS ili JS fajla promijenite oznaku `?v=…` uz `css/styles.css` i skripte na dnu `index.html` (npr. na današnji datum). Inače posjetioci mogu još neko vrijeme dobijati stari fajl iz keša preglednika.
 
 ## Šta udruženje još treba unijeti
 
