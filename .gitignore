@@ -1,0 +1,10 @@
+# Lokalna podešavanja razvojnog okruženja (Claude Code)
+.claude/
+
+# Python keš alata
+__pycache__/
+*.pyc
+
+# Windows
+Thumbs.db
+desktop.ini

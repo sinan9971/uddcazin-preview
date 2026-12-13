@@ -1,0 +1,436 @@
+# ===========================================================================
+# Udruženje distrofičara Cazin – uddcazin.ba
+# GENERISANO: tools/build_redirects.py – ne uređivati ručno.
+#
+# Ako WordPress ostaje u istom folderu: ovaj sadržaj ide IZNAD bloka
+# „# BEGIN WordPress“, a taj blok ostaje kakav jeste.
+# ===========================================================================
+
+# Početna stranica je statični index.html (a ne WordPressov index.php)
+DirectoryIndex index.html index.php
+
+# Kompresija teksta (HTML, CSS, JS – js/data.js je oko 300 KB)
+<IfModule mod_deflate.c>
+AddOutputFilterByType DEFLATE text/html text/css text/javascript application/javascript application/json image/svg+xml
+</IfModule>
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteBase /
+
+# --- 1. Objave koje postoje na novoj stranici (79) -> /#objava-ID
+# 2026-11-02 · IV Kongres osoba s invaliditetom BiH i ostale aktivnosti
+RewriteRule ^iv-kongres-osoba-s-invaliditetom-bih-i-ostale-aktivnosti/?$ /#objava-1881 [R=301,L,NE,QSD]
+# 2026-10-17 · NAŠA AKTIVNA JESEN SE NASTAVLJA
+RewriteRule ^nasa-aktivna-jesen-se-nastavlja/?$ /#objava-1865 [R=301,L,NE,QSD]
+# 2026-09-25 · 📸 Pogledajte kako je izgledalo naše ljeto
+RewriteRule ^\xF0\x9F\x93\xB8-pogledajte-kako-je-izgledalo-nase-ljeto/?$ /#objava-1788 [R=301,L,NE,QSD]
+# 2026-06-06 · 30 dana borbe, zagovaranja i promjena za osobe sa invaliditetom i rijetkim bolestima
+RewriteRule ^30-dana-borbe-zagovaranja-i-promjena-za-osobe-sa-invaliditetom-i-rijetkim-bolestima/?$ /#objava-1765 [R=301,L,NE,QSD]
+# 2026-04-20 · Participacija pacijenata kao temelj modernog zdravstva
+RewriteRule ^participacija-pacijenata-kao-temelj-modernog-zdravstva/?$ /#objava-1759 [R=301,L,NE,QSD]
+# 2026-03-14 · XII Redovna Skupština i IV tradicionalni iftar Udruženja distrofičara Cazin
+RewriteRule ^xii-redovna-skupstina-i-iv-tradicionalni-iftar-udruzenja-distroficara-cazin/?$ /#objava-1750 [R=301,L,NE,QSD]
+# 2026-03-05 · ORGANIZACIJA OBILJEŽAVANJA MEĐUNARODNOG DANA RIJETKIH BOLESTI U SARAJEVU
+RewriteRule ^organizacija-obiljezavanja-medunarodnog-dana-rijetkih-bolesti-u-sarajevu/?$ /#objava-1722 [R=301,L,NE,QSD]
+# 2026-01-28 · Financiranje invalidskih udruženja u Cazinu
+RewriteRule ^financiranje-invalidskih-udruzenja-u-cazinu/?$ /#objava-1717 [R=301,L,NE,QSD]
+# 2026-01-03 · USPJEŠNO ZAVRŠENA 2025 I POČETA 2026 ODINA
+RewriteRule ^uspjesno-zavrsena-2025-i-poceta-2026-odina/?$ /#objava-1713 [R=301,L,NE,QSD]
+# 2025-11-29 · U SUSRET MEĐUNARODNOM DANU OSOBA S INVALIDITETOM 2025
+RewriteRule ^u-susret-medunarodnom-danu-osoba-s-invaliditetom-2025/?$ /#objava-1706 [R=301,L,NE,QSD]
+# 2025-11-02 · USPJEŠNOST KAMPANJE “BUDITE NAŠA SNAGA” – Invalidska udruženja u Cazinu i budžetsko financ
+RewriteRule ^uspjesnost-kampanje-budite-nasa-snaga-invalidska-udruzenja-u-cazinu-i-budzetsko-financiranje/?$ /#objava-1701 [R=301,L,NE,QSD]
+# 2025-10-16 · Bez održivog financiranja nema inkluzivnog društva – apel invalidskih udruženja vlastima
+RewriteRule ^bez-odrzivog-financiranja-nema-inkluzivnog-drustva-apel-invalidskih-udruzenja-vlastima/?$ /#objava-1691 [R=301,L,NE,QSD]
+# 2025-09-24 · U CAZINU URUČENA INICIJATIVA ZA BOLJE FINANSIRANJE INVALIDSKIH UDRUŽENJA
+RewriteRule ^u-cazinu-urucena-inicijativa-za-bolje-finansiranje-invalidskih-udruzenja/?$ /#objava-1688 [R=301,L,NE,QSD]
+# 2025-09-06 · INICJATIVA ZA BOLJE FINANCIRANJE INVALIDSKIH UDRUŽENJA
+RewriteRule ^inicjativa-za-bolje-financiranje-invalidskih-udruzenja/?$ /#objava-1681 [R=301,L,NE,QSD]
+# 2025-08-07 · OSNOV ZA BUDŽETSKA FINANCIRANJA INVALIDSKIH UDRUŽENJA
+RewriteRule ^financiranja-invalidskih-udruzenja-kroz-sistem-za-sve-nivoe-vlasti-bih-fbih/?$ /#objava-1675 [R=301,L,NE,QSD]
+# 2025-06-29 · BUDITE NAŠA SNAGA PRIJE LJETNJE PAUZE
+RewriteRule ^budite-nasa-snaga-prije-ljetnje-pauze/?$ /#objava-1671 [R=301,L,NE,QSD]
+# 2025-06-02 · KAKO SMO OBILJEŽILI SEDMICU BORBE PROTIV DISTROFIJE 2025
+RewriteRule ^kako-smo-obiljezili-sedmicu-borbe-protiv-distrofije/?$ /#objava-1614 [R=301,L,NE,QSD]
+# 2025-05-26 · SEDMICA BORBE PROTIV DISTROFIJE
+RewriteRule ^sedmica-borbe-protiv-distrofije/?$ /#objava-1610 [R=301,L,NE,QSD]
+# 2025-05-17 · FORUM SA GRAĐANIMA “BUDITE NAŠA SNAGA”
+RewriteRule ^forum-sa-gradanima-budite-nasa-snaga/?$ /#objava-1597 [R=301,L,NE,QSD]
+# 2025-05-14 · Drugi mjesec kampanje “BUDITE NAŠA SNAGA”
+RewriteRule ^drugi-mjesec-kampanje-budite-nasa-snaga/?$ /#objava-1587 [R=301,L,NE,QSD]
+# 2025-05-09 · SKUPŠTINA I JAČANJE KAPACITETA UNIJE OOSI U BIH
+RewriteRule ^skupstina-i-jacanje-kapaciteta-unije-oosi-u-bih/?$ /#objava-1571 [R=301,L,NE,QSD]
+# 2025-05-03 · PROGRAMSKE PRIPREME ZA SEDMICU BORBE PROTIV DISTROFIJE
+RewriteRule ^programske-pripreme-za-sedmicu-borbe-protiv-distrofije/?$ /#objava-1564 [R=301,L,NE,QSD]
+# 2025-04-19 · KAMPANJA “BUDITE NAŠA SNAGA”
+RewriteRule ^kampanja-budite-nasa-snaga/?$ /#objava-1541 [R=301,L,NE,QSD]
+# 2025-04-19 · 11. REDOVNA IZVJEŠTAJNA SKUPŠTINA I  2. TRADICIONALNI IFTAR ČLANOVA
+RewriteRule ^11-redovna-izvjestajna-skupstina-i-2-tradicionalni-iftar-clanova/?$ /#objava-1538 [R=301,L,NE,QSD]
+# 2025-04-19 · ZAJEDNO AKTIVNI ZAJEDNO SLOBODNI
+RewriteRule ^zajedno-aktivni-zajedno-slobodni-2/?$ /#objava-910 [R=301,L,NE,QSD]
+# 2025-04-12 · 𝐊𝐨𝐚𝐥𝐢𝐜𝐢𝐣𝐚 𝐳𝐚 𝐳𝐝𝐫𝐚𝐯𝐥𝐣𝐞 „𝐒𝐀𝐋𝐔𝐒“ – 𝐍𝐨𝐯𝐨 𝐩𝐨𝐠𝐥𝐚𝐯𝐥𝐣𝐞 𝐮 𝐳𝐚𝐠𝐨𝐯𝐚𝐫𝐚𝐧𝐣𝐮 𝐤𝐯𝐚𝐥𝐢𝐭𝐞𝐭𝐧𝐢𝐣𝐢𝐡 𝐳𝐝𝐫𝐚𝐯𝐬𝐭𝐯𝐞𝐧𝐢𝐡 𝐮𝐬
+RewriteRule ^\xF0\x9D\x90\x8A\xF0\x9D\x90\xA8\xF0\x9D\x90\x9A\xF0\x9D\x90\xA5\xF0\x9D\x90\xA2\xF0\x9D\x90\x9C\xF0\x9D\x90\xA2\xF0\x9D\x90\xA3\xF0\x9D\x90\x9A-\xF0\x9D\x90\xB3\xF0\x9D\x90\x9A-\xF0\x9D\x90\xB3\xF0\x9D\x90\x9D\xF0\x9D\x90\xAB\xF0\x9D\x90\x9A\xF0\x9D\x90\xAF/?$ /#objava-1521 [R=301,L,NE,QSD]
+# 2025-04-09 · SVJETSKI DAN ZDRAVLJA – HealthFest
+RewriteRule ^svjetski-dan-zdravlja-healthfest/?$ /#objava-1509 [R=301,L,NE,QSD]
+# 2024-11-10 · ŠTA SMO TO RADILI LJETOS
+RewriteRule ^sta-smo-to-radili-ljetos/?$ /#objava-1020 [R=301,L,NE,QSD]
+# 2024-09-17 · PROJEKAT GLASAJ ZA ŽIVOT
+RewriteRule ^projekat-glasaj-za-zivot/?$ /#objava-1017 [R=301,L,NE,QSD]
+# 2024-09-12 · PODIGNI SVOJ GLAS GLASAJ ZA DUCHENE
+RewriteRule ^podigni-svoj-glas-glasaj-za-duchene/?$ /#objava-1004 [R=301,L,NE,QSD]
+# 2024-06-19 · RAD I DJELOVANJE UDRUŽENJA
+RewriteRule ^993-2/?$ /#objava-993 [R=301,L,NE,QSD]
+# 2024-05-08 · ZAVRŠEN PROJEKAT ZAJEDNO AKTIVNI ZAJEDNO SLOBODNI
+RewriteRule ^proba/?$ /#objava-980 [R=301,L,NE,QSD]
+# 2024-03-23 · ZAJEDNO AKTIVNI ZAJEDNO SLOBODNI
+RewriteRule ^zajedno-aktivni-zajedno-slobodni/?$ /#objava-896 [R=301,L,NE,QSD]
+# 2024-03-17 · 10. REDOVNA SKUPŠTINA I ZAJEDNIČKI IFTAR ZA ČLANOVE UDRUŽENJA I NJIHOVE PORODICE
+RewriteRule ^10-redovna-skupstina-i-zajednicki-iftar-za-clanove-udruzenja-i-njihove-porodice/?$ /#objava-877 [R=301,L,NE,QSD]
+# 2024-03-09 · NASTAVLJAMO PRIČU O PERSONALNOJ ASISTENCIJI
+RewriteRule ^nastavljamo-pricu-o-personalnoj-asistenciji/?$ /#objava-861 [R=301,L,NE,QSD]
+# 2024-02-15 · JAVNI POZIV ZA MLADE OD 18 – 35 GODINA  ZA BESPLATNU EDUKACIJU PRUŽANJA USLUGE PERSONALNE 
+RewriteRule ^javni-poziv-za-mlade-od-18-35-godina-za-besplatnu-edukaciju-pruzanja-usluge-personalne-asistencije/?$ /#objava-855 [R=301,L,NE,QSD]
+# 2024-02-03 · SASTANAK U FEDERALNOM MINISTARSTVU ZDRAVSTVA TRAŽIMO SISTEMSKA RJEŠENJA
+RewriteRule ^sastanak-u-federalnom-ministarstvu-zdravstva-trazimo-sistemska-rjesenja/?$ /#objava-845 [R=301,L,NE,QSD]
+# 2024-01-16 · 10 GODINA MEDICINSKE REHABILITACIJE I BANJSKOG LIJEČENJA
+RewriteRule ^10-godina-medicinske-rehabilitacije-i-banjskog-lijecenja/?$ /#objava-827 [R=301,L,NE,QSD]
+# 2023-12-29 · S POTPISOM UGOVORA ZA DVA NOVA PROJEKTA OPTIMISTIČNO U 2024.g.
+RewriteRule ^sa-potpisom-ugovora-za-dva-nova-projekta-ulazimo-u-optimisticni-u-2024-g/?$ /#objava-814 [R=301,L,NE,QSD]
+# 2023-12-19 · USPJEŠNO ZAVRŠAVAMO 2023 GODINU
+RewriteRule ^uspjesno-zavrsavamo-2023-godinu/?$ /#objava-809 [R=301,L,NE,QSD]
+# 2023-11-22 · ZAHVALJUJUĆI FINANSIJSKOJ PODRŠCI GRADA CAZINA I VLADE USKa USPJEŠNO PRIVODIMO KRAJU 2023 
+RewriteRule ^zahvaljujuci-finansijskoj-podrsci-grada-cazina-i-vlade-uska-uspjesno-privodimo-kraju-2023-godinu/?$ /#objava-802 [R=301,L,NE,QSD]
+# 2023-07-03 · 10 USPJEŠNIH GODINA DJELOVANJA
+RewriteRule ^10-uspjesnih-godina-djelovanja/?$ /#objava-772 [R=301,L,NE,QSD]
+# 2023-06-26 · POTPISAN UGOVOR ZA NOVE PROJEKTE: Prevencija ovisnosti o alkoholu, kocki i opijatima čije 
+RewriteRule ^potpisan-ugovor-za-nove-projekte-prevencija-ovisnosti-o-alkoholu-kocki-i-opijatima-cije-konzumiranje-se-uzima-kao-razlog-socijalne-iskljucenosti-zbog-invaliditeta/?$ /#objava-769 [R=301,L,NE,QSD]
+# 2023-05-29 · EDUKACIJOM, SPORTSKOM, REKREATIVNOM I ZDRAVSTVENOM REPRODUKCIJOM OBILJEŽILI SMO SEDMICU BO
+RewriteRule ^edukacijom-sportskom-rekreativnom-i-zdravstvenom-reprodukcijom-obiljezili-smo-sedmicu-borbe-protiv-distrofije-2023/?$ /#objava-731 [R=301,L,NE,QSD]
+# 2023-04-26 · BROŠURA O ZAŠTITI OSOBA S INVALIDITETOM U VRIJEME KATASTROFA
+RewriteRule ^brosura-o-zastiti-osoba-s-invaliditetom-u-vrijeme-katastrofa/?$ /#objava-724 [R=301,L,NE,QSD]
+# 2023-04-15 · AKTIVNOSTI PROJEKTA SOCIJALNE REPRODUKCIJE OSOBA S INVALIDITETOM
+RewriteRule ^aktivnosti-projekta-socijalne-reprodukcije-osoba-s-invaliditetom/?$ /#objava-683 [R=301,L,NE,QSD]
+# 2023-03-28 · ZAVRŠEN PROJEKAT BEZ ASISTENCIJE NEMA EGZISTENCIJE
+RewriteRule ^zavrsen-projekat-bez-asistencije-nema-egzistencije/?$ /#objava-667 [R=301,L,NE,QSD]
+# 2023-03-05 · PREZENTACIJOM NOVIH PROJEKATA I  REDOVNOM SKUPŠTINOM ZAVRŠILI 2022 I POČELI 2023
+RewriteRule ^prezentacijom-novih-projekata-i-redovnom-skupstinom-zavrsili-2022-i-poceli-2023/?$ /#objava-657 [R=301,L,NE,QSD]
+# 2022-12-14 · SOCIJALNOM REPRODUKCIJOM DO ODRŽIVE SOCIJALNE KLJUČENOSTI OSOBA S INVALIDITETOM
+RewriteRule ^socijalnom-reprodukcijom-do-odrzive-socijalne-kljucenosti-osoba-s-invaliditetom/?$ /#objava-647 [R=301,L,NE,QSD]
+# 2022-11-21 · DISTROFIČARI CAZINA POČINJU DRUGI PROJEKAT U 2022 FINANCIRAN SREDSTVIMA EVROPSKE UNIJE
+RewriteRule ^distroficari-cazina-pocinju-drugi-projekat-u-2022-financiran-sredstvima-evropske-unije/?$ /#objava-635 [R=301,L,NE,QSD]
+# 2022-11-15 · ČETVRTOM RADIONICOM ZAVRŠENE EDUKACIJE PERSONALNIH ASISTENATA
+RewriteRule ^cetvrtom-radionicom-zavrsene-edukacije-personalnih-asistenata/?$ /#objava-628 [R=301,L,NE,QSD]
+# 2022-11-05 · TREĆA EDUKACIJA PERSONALNIH ASISTENATA ZA OSOBE SA INVALIDITETOM U CAZINU
+RewriteRule ^treca-edukativna-radionica-personalnih-asistenata-za-osobe-sa-invaliditetom-u-cazinu/?$ /#objava-621 [R=301,L,NE,QSD]
+# 2022-10-07 · PERSONALNA ASISTENCIJE I POMOĆ U KUĆI ZA OSOBE SA INVALIDITETOM U CAZINU
+RewriteRule ^personalna-asistencije-i-pomoc-u-kuci-za-osobe-sa-invaliditetom-u-cazinu/?$ /#objava-618 [R=301,L,NE,QSD]
+# 2022-09-17 · NASTAVAK AKTIVNOSTI SERVIS PERSONALNE ASISTENCIJE ZA OSI U CAZINU
+RewriteRule ^nastavak-aktivnosti-servis-personalne-asistencije-za-osi-u-cazinu/?$ /#objava-600 [R=301,L,NE,QSD]
+# 2022-07-28 · MEDIJSKA PRATNJA PRVA EDUKATIVNA RADIONICA ZA ČLANOVE UDRUŽENJA U SKLOPU PROJEKTA BEZ ASIS
+RewriteRule ^medijska-pratnja-prva-edukativna-radionica-za-clanove-udruzenja-u-sklopu-projekta-bez-asistencije-nema-egzistencije/?$ /#objava-594 [R=301,L,NE,QSD]
+# 2022-07-27 · PERSONALNA ASISTENCIJA ZA OSOBE SA INVALIDITETOM U CAZINU
+RewriteRule ^personalna-asistencija-za-osobe-sa-invaliditetom-u-cazinu/?$ /#objava-582 [R=301,L,NE,QSD]
+# 2022-07-21 · Probudimo svijest o neuromišićnim oboljenjima
+RewriteRule ^probudimo-svijest-o-neuromisicnim-oboljenjima/?$ /#objava-573 [R=301,L,NE,QSD]
+# 2022-07-05 · PERSONALNA ASISTENCIJA ZA OSOBE SA INVALIDITETOM
+RewriteRule ^personalna-asistencija-za-osobe-sa-invaliditetom/?$ /#objava-561 [R=301,L,NE,QSD]
+# 2022-05-30 · NIZ USPJEŠNIH AKTIVNOSTI U MJESECU KOJEM SE OBILJEŽAVA SEDMICA BORBE PROTIV DISTROFIJE
+RewriteRule ^niz-uspjesni-aktivnosti-u-mjesecu-kojem-se-obiljezava-sedmica-borbe-protiv-distrofije/?$ /#objava-1439 [R=301,L,NE,QSD]
+# 2022-05-02 · BAJRAM ŠERIF MUBAREK OLSUN
+RewriteRule ^bajram-serif-mubarek-olsun/?$ /#objava-547 [R=301,L,NE,QSD]
+# 2022-04-23 · POČETAK AKTIVNOSTI NABAVKE VOZILA ZA PREVOZ OSOBA U INVALIDSKIM KOLICIMA
+RewriteRule ^pocetak-aktivnosti-nabavke-vozila-za-prevoz-osoba-u-invalidskim-kolicima/?$ /#objava-520 [R=301,L,NE,QSD]
+# 2022-04-12 · OSNAŽIVANJE KAPACITETA ZA SOCIJALNO UKLJUČIVANJE OSOBA SA INVALIDITETOM
+RewriteRule ^osnazivanje-kapaciteta-za-socijalno-ukljucivanje-osoba-sa-invaliditetom/?$ /#objava-508 [R=301,L,NE,QSD]
+# 2022-03-17 · U SUSRET NOVIM ZAPOŠLJAVANJIMA OSOBA SA INVALIDITETOM
+RewriteRule ^u-susret-novim-zaposljavanjima-osoba-sa-invaliditetom/?$ /#objava-500 [R=301,L,NE,QSD]
+# 2022-03-15 · POKRENUTA INICIJATIVA ZA POVISIVANJE NERATNIH INVALIDNINA U FBIH I UVRSTAVANJA OSI 60-80% 
+RewriteRule ^pokrenuta-inicijativa-za-povisivanje-neratnih-invalidnina-u-fbih/?$ /#objava-495 [R=301,L,NE,QSD]
+# 2022-03-09 · JOŠ JEDNA ELEKTROMOTORNA INVALIDSKA KOLICA ZA DISTROFIČARE CAZINA
+RewriteRule ^jos-jedna-elektromotorna-invalidska-kolica-za-distroficare-cazina/?$ /#objava-480 [R=301,L,NE,QSD]
+# 2022-03-01 · MEĐUNARODNI DAN RJETKIH BOLESTI U BIH
+RewriteRule ^medunarodni-dan-rjetkih-bolesti-u-bih/?$ /#objava-470 [R=301,L,NE,QSD]
+# 2022-02-01 · Formiran Savez za rijetke bolesti Bosne i Hercegovine
+RewriteRule ^formiran-savez-za-rijetke-bolesti-bosne-i-hercegovine/?$ /#objava-448 [R=301,L,NE,QSD]
+# 2021-12-27 · LIJEČENJE
+RewriteRule ^lijecenje-2/?$ /#objava-424 [R=301,L,NE,QSD]
+# 2021-12-27 · DODJELJENO JOŠ JEDNO SPECIJALNO ORTO/MEDICINSKO POMAGALO
+RewriteRule ^dodjeljeno-jos-jedno-specijalno-orto-medicinsko-pomagalo/?$ /#objava-394 [R=301,L,NE,QSD]
+# 2021-12-21 · HUMANITARNE AKTIVNOSTI ZAJEDNO U BiH
+RewriteRule ^humanitarne-aktivnosti-zajedno-u-bih/?$ /#objava-209 [R=301,L,NE,QSD]
+# 2021-12-21 · DODJELJENA JOŠ JEDNA ELEKTROMOTORNA INVALIDSKA KOLICA
+RewriteRule ^dodjeljena-jos-jedna-elektromotorna-invalidska-kolica-2/?$ /#objava-205 [R=301,L,NE,QSD]
+# 2021-12-10 · to smo mi
+RewriteRule ^to-smo-mi/?$ /#objava-112 [R=301,L,NE,QSD]
+# 2021-12-09 · NASTAVLJA SE DODJELA INVALIDSKIH KOLICA I DRUGIH POMAGALA
+RewriteRule ^nastavlja-se-dodjela-invalidskih-kolica-i-drugih-pomagala/?$ /#objava-72 [R=301,L,NE,QSD]
+# 2021-12-09 · NOVI PROJEKTI NOVE AKTIVNOSTI
+RewriteRule ^novi-projekti-nove-aktivnosti/?$ /#objava-66 [R=301,L,NE,QSD]
+# 2021-12-09 · PITANJA I ODGOVORI O MIŠIĆNOJ DISTROFIJI
+RewriteRule ^pitanja-i-odgovori-o-misicnoj-distrofiji/?$ /#objava-41 [R=301,L,NE,QSD]
+# 2021-12-09 · SOCIJALNA INTEGRACIJA
+RewriteRule ^socijalna-integracija/?$ /#objava-37 [R=301,L,NE,QSD]
+# 2021-12-09 · PODJELA MIŠIĆNIH DISTROFIJA
+RewriteRule ^podjela-misicnih-distrofija/?$ /#objava-31 [R=301,L,NE,QSD]
+# 2021-12-09 · DISTROFIJA
+RewriteRule ^distrofija/?$ /#objava-24 [R=301,L,NE,QSD]
+# 2021-12-09 · AKTIVNOSTI SOCIJALNE REPRODUKCIJE OBOLJELIH OD DISTROFIJE
+RewriteRule ^aktivnosti-socijalne-reprodukcije-oboljelih-od-distrofije/?$ /#objava-15 [R=301,L,NE,QSD]
+
+# --- 2. Objave koje nisu prenesene (13: bez sadržaja ili kopije) -> objava ili sekcija
+# 2022-03-11 · PREZENTACIJA FINANSIRANJA ZAPOŠLJAVANJA OSOBA SA INVALIDITETOM U FEDERACIJI BIH
+RewriteRule ^prezentacija-finansiranja-zaposljavanja-osoba-sa-invaliditetom-u-federaciji-bih/?$ /#vijesti [R=301,L,NE,QSD]
+# 2022-02-10 · INICIJATIVA DISTROFIČARA CAZINA I BUŽIMA PREMIJA I RJEŠAVANJU ADMINISTRATIVNIH ZAVRZLAMA P
+RewriteRule ^inicijativa-distroficara-cazina-i-buzima-premija-zo-na-rjesavanju-premija-dministrativnih-zavrzlama-premije-zo/?$ /#vijesti [R=301,L,NE,QSD]
+# 2021-12-26 · REKREACIJA
+RewriteRule ^rekreacija/?$ /#vijesti [R=301,L,NE,QSD]
+# 2021-12-24 · SOCIJALNA REPRODUKCIJA OSOBA SA INVALIDITETOM
+RewriteRule ^socijalna-reprodukcija-osoba-sa-invaliditetom/?$ /#vijesti [R=301,L,NE,QSD]
+# 2021-12-24 · HUMANA REPRODUKCIJA OSI KROZ PANDEMIJU COVIDa19
+RewriteRule ^humana-reprodukcija-osi-kroz-pandemiju-covida19/?$ /#vijesti [R=301,L,NE,QSD]
+# 2021-12-24 · JEDNAK PRISTUP PRAVDI
+RewriteRule ^jednak-pristup-pravdi/?$ /#vijesti [R=301,L,NE,QSD]
+# 2021-12-24 · ZAJEDNO UČIMO DA OKOLINU ZAŠTITIMO
+RewriteRule ^zajedno-ucimo-da-okolinu-zastitimo/?$ /#vijesti [R=301,L,NE,QSD]
+# 2021-12-21 · ZAŠTITA PRAVA DJECE I MLADIH ŽRTAVA PROSJAČENJA SA INVALIDITETOM
+RewriteRule ^227-2/?$ /#vijesti [R=301,L,NE,QSD]
+# 2021-12-21 · EDUKACIJA
+RewriteRule ^edukacija/?$ /#galerija [R=301,L,NE,QSD]
+# 2021-12-21 · SERVISI PODRŠKE
+RewriteRule ^zajedno-u-bosni-i-hercegovini/?$ /#aktivnosti [R=301,L,NE,QSD]
+# 2021-12-17 · ORTPEDSKA I DRUGA OMAGALA
+RewriteRule ^dodjeljena-jos-jedna-elektromotorna-invalidska-kolica/?$ /#aktivnosti [R=301,L,NE,QSD]
+# 2021-12-09 · MEDICINSKA REHABILITACIJA
+RewriteRule ^medicinska-rehabilitacija/?$ /#aktivnosti [R=301,L,NE,QSD]
+# 2021-12-09 · PROBA
+RewriteRule ^lijecenje/?$ /#objava-424 [R=301,L,NE,QSD]
+
+# --- 3. Kratke WordPress adrese (?p=ID, ?page_id=ID, ?cat=ID)
+RewriteCond %{QUERY_STRING} (?:^|&)p=1881(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-1881 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=1865(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-1865 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=1788(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-1788 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=1765(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-1765 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=1759(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-1759 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=1750(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-1750 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=1722(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-1722 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=1717(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-1717 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=1713(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-1713 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=1706(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-1706 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=1701(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-1701 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=1691(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-1691 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=1688(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-1688 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=1681(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-1681 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=1675(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-1675 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=1671(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-1671 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=1614(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-1614 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=1610(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-1610 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=1597(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-1597 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=1587(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-1587 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=1571(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-1571 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=1564(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-1564 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=1541(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-1541 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=1538(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-1538 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=910(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-910 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=1521(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-1521 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=1509(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-1509 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=1020(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-1020 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=1017(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-1017 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=1004(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-1004 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=993(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-993 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=980(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-980 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=896(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-896 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=877(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-877 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=861(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-861 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=855(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-855 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=845(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-845 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=827(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-827 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=814(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-814 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=809(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-809 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=802(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-802 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=772(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-772 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=769(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-769 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=731(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-731 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=724(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-724 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=683(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-683 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=667(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-667 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=657(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-657 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=647(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-647 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=635(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-635 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=628(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-628 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=621(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-621 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=618(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-618 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=600(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-600 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=594(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-594 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=582(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-582 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=573(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-573 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=561(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-561 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=1439(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-1439 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=547(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-547 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=520(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-520 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=508(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-508 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=500(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-500 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=495(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-495 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=490(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#vijesti [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=480(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-480 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=470(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-470 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=460(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#vijesti [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=448(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-448 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=424(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-424 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=394(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-394 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=328(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#vijesti [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=310(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#vijesti [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=306(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#vijesti [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=301(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#vijesti [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=295(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#vijesti [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=227(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#vijesti [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=209(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-209 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=205(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-205 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=143(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#galerija [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=134(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#aktivnosti [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=124(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#aktivnosti [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=112(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-112 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=72(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-72 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=66(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-66 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=43(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#aktivnosti [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=41(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-41 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=39(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-424 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=37(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-37 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=31(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-31 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=24(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-24 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)p=15(?:&|$)
+RewriteRule ^(?:index\.php)?$ /#objava-15 [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (?:^|&)(?:p|page_id|cat)=\d+(?:&|$)
+RewriteRule ^(?:index\.php)?$ / [R=301,L,QSD]
+
+# --- 4. Kategorije (i njihove podstranice /page/2/)
+RewriteRule ^category/aktivnosti(?:/.*)?$ /#vijesti [R=301,L,NE,QSD]
+RewriteRule ^category/brosure(?:/.*)?$ /#vijesti [R=301,L,NE,QSD]
+RewriteRule ^category/coach(?:/.*)?$ /#vijesti [R=301,L,NE,QSD]
+RewriteRule ^category/distrofija(?:/.*)?$ /#o-distrofiji [R=301,L,NE,QSD]
+RewriteRule ^category/edukacija(?:/.*)?$ /#vijesti [R=301,L,NE,QSD]
+RewriteRule ^category/galerija(?:/.*)?$ /#galerija [R=301,L,NE,QSD]
+RewriteRule ^category/lijecenje(?:/.*)?$ /#vijesti [R=301,L,NE,QSD]
+RewriteRule ^category/medicinska-rehabilitacija(?:/.*)?$ /#aktivnosti [R=301,L,NE,QSD]
+RewriteRule ^category/o-nama(?:/.*)?$ /#o-nama [R=301,L,NE,QSD]
+RewriteRule ^category/ortopedska-pomagala(?:/.*)?$ /#aktivnosti [R=301,L,NE,QSD]
+RewriteRule ^category/personalna-asistencija-i-servisi-podrske(?:/.*)?$ /#aktivnosti [R=301,L,NE,QSD]
+RewriteRule ^category/pitanja(?:/.*)?$ /#o-distrofiji [R=301,L,NE,QSD]
+RewriteRule ^category/podjel-misicnih-distrofija(?:/.*)?$ /#o-distrofiji [R=301,L,NE,QSD]
+RewriteRule ^category/problem-socijalne-integracije(?:/.*)?$ /#o-distrofiji [R=301,L,NE,QSD]
+RewriteRule ^category/program-podrske(?:/.*)?$ /#aktivnosti [R=301,L,NE,QSD]
+RewriteRule ^category/rekreacija(?:/.*)?$ /#vijesti [R=301,L,NE,QSD]
+RewriteRule ^category/socijalna-reprodukcija(?:/.*)?$ /#vijesti [R=301,L,NE,QSD]
+RewriteRule ^category/sport(?:/.*)?$ /#vijesti [R=301,L,NE,QSD]
+RewriteRule ^category/sta-je-distrofija(?:/.*)?$ /#o-distrofiji [R=301,L,NE,QSD]
+RewriteRule ^category/uncategorized(?:/.*)?$ /#vijesti [R=301,L,NE,QSD]
+RewriteRule ^category/vijesti(?:/.*)?$ /#vijesti [R=301,L,NE,QSD]
+
+# --- 5. WordPress stranice
+RewriteRule ^contact/?$ /#kontakt [R=301,L,NE,QSD]
+RewriteRule ^about-us/?$ /#o-nama [R=301,L,NE,QSD]
+RewriteRule ^pricing/?$ / [R=301,L,NE,QSD]
+RewriteRule ^amenities/?$ / [R=301,L,NE,QSD]
+RewriteRule ^sample-page/?$ / [R=301,L,NE,QSD]
+
+# --- 6. Arhive po datumu, podstranice početne, autori, RSS
+RewriteRule ^\d{4}(?:/\d{2}(?:/\d{2})?)?(?:/page/\d+)?/?$ /#vijesti [R=301,L,NE,QSD]
+RewriteRule ^page/\d+/?$ /#vijesti [R=301,L,NE,QSD]
+RewriteRule ^author/ / [R=301,L,NE,QSD]
+RewriteRule ^(?:comments/)?feed/?$ / [R=301,L,NE,QSD]
+
+# --- 7. Stare adrese slika -> assets/uploads/ (samo ako fajl na staroj putanji više ne postoji)
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^wp-content/uploads/(.+)$ /assets/uploads/$1 [R=301,L]
+</IfModule>
