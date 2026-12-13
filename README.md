@@ -20,7 +20,7 @@ Statična stranica (HTML/CSS/JS, bez biblioteka i bez build koraka). Ovaj README
 | O distrofiji | četiri teksta o distrofiji, otvaraju se u dijalogu |
 | Vijesti i objave | 27 objava (2025–2026), filteri po temi i godini, pregled pune objave |
 | Arhiva objava (`#arhiva`) | 46 objava iz 2021–2024, po godinama (sklopivi `<details>`), otvaraju se u istom pregledu |
-| Aktivnosti i projekti | 5 oblasti rada i vremenska linija |
+| Aktivnosti i projekti | 5 oblasti rada i „Zagovaranje i mreže kroz godine“: tabovi po godinama, ključni događaj svake godine, tekuća godina se dodaje sama |
 | Galerija | 18 fotografija s alt tekstovima i uvećanim prikazom |
 | Podrška + partneri | članstvo, saradnja, donacije, 13 logotipa partnera |
 | Kontakt | adresa, telefon, e‑mail, karta (link) i dugmad „Pratite nas“ za Facebook i YouTube |
@@ -96,6 +96,8 @@ pa otvoriti http://localhost:5173.
 - `index.html` – struktura i statični sadržaj
 - `css/styles.css` – dizajn sistem (varijable, tipografija, raspored, responzivnost)
 - `js/main.js` – slajder, filteri vijesti, pregled objave, galerija, lightbox, meni
+- `js/zagovaranje-data.js` – **ovdje se upisuju** stavke za „Zagovaranje i mreže kroz godine“ (uputstvo je na vrhu fajla)
+- `js/zagovaranje.js` – prikaz te sekcije (tabovi, tekuća godina); ne treba ga mijenjati
 - `js/data.js` – **automatski generisano**: 79 objava (vijesti, arhiva, O nama, O distrofiji) i galerija
 - `assets/utica-logo.png` – znak udruženja s providnom pozadinom (256 × 256), napravljen iz `utica.jpg`
 - `assets/favicon-32.png`, `assets/favicon-64.png`, `assets/apple-touch-icon.png` – ikone za karticu preglednika i telefon
@@ -114,6 +116,24 @@ python -I -X utf8 tools/build_redirects.py --test
 ```
 
 Nove objave se dodaju u `NEWS_IDS` u skripti, a fotografije za galeriju u `GALLERY`.
+
+## Zagovaranje i mreže kroz godine: unos za novu godinu
+
+Podaci su u `js/zagovaranje-data.js`, odvojeni od HTML‑a. Nova stavka se kopira na vrh niza `window.UDC_ZAGOVARANJE`, npr. za 2027:
+
+```js
+{ year: 2027, highlightTag: "Kampanja", featured: true,
+  title: "Naslov ključnog događaja",
+  summary: "Kratak opis: šta je urađeno i šta je postignuto.",
+  partnerOrNetwork: "Mreža ili partneri", period: "mart – juni 2027.",
+  link: "#objava-1234", linkText: "Pročitajte objavu" },
+```
+
+- Obavezni su samo `year` i `title`. Ostala polja (`summary`, `partnerOrNetwork`, `highlightTag`, `period`, `link`, `linkText`, `image`, `imageAlt`) se izostave ako ih nema.
+- `featured: true` označava ključni događaj godine. Ostale stavke te godine vide se u tabu godine, a u pregledu „Sve godine“ kao „Još N aktivnosti“.
+- `link` je objava na ovoj stranici (`#objava-ID`, broj objave je u adresi objave) ili vanjska adresa (`https://…`). `image` je putanja `assets/…` i uz nju ide `imageAlt`, opis fotografije.
+- Godine se slažu same, od najnovije. Tekuća godina se čita iz datuma: dok za nju nema stavke, na vrhu piše „Planiranje i ključne aktivnosti zagovaranja u toku“. Kod ne treba mijenjati, samo podatke.
+- Ako stavka nema godinu ili naslov, preskače se, a razlog se ispisuje u konzoli preglednika (F12).
 
 ## Šta udruženje još treba unijeti
 

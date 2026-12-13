@@ -352,39 +352,15 @@
         </ol>
       </div>
 
-      <div class="container timeline">
-        <h3 class="subhead">Zagovaranje i mreže kroz godine</h3>
-        <ol class="timeline__list" role="list">
-          <li>
-            <span class="timeline__year">2012</span>
-            <p>Osnivačka skupština Udruženja distrofičara Cazin, 14. 10. 2012.</p>
-          </li>
-          <li>
-            <span class="timeline__year">2015</span>
-            <p>Počinjemo obilježavati Sedmicu borbe protiv distrofije u Cazinu.</p>
-          </li>
-          <li>
-            <span class="timeline__year">2022</span>
-            <p>Formiran Savez za rijetke bolesti BiH – udruženje je jedan od osnivača.</p>
-            <a class="text-link text-link--small" href="#objava-1722" data-post="1722">Dan rijetkih bolesti 2026.</a>
-          </li>
-          <li>
-            <span class="timeline__year">2024</span>
-            <p>Projekat „Glasaj za život“. Danas smo članica Upravnog odbora inicijative koja okuplja više od 35 udruženja pacijenata iz cijele BiH.</p>
-            <a class="text-link text-link--small" href="#objava-1759" data-post="1759">Participacija pacijenata</a>
-          </li>
-          <li>
-            <span class="timeline__year">2025</span>
-            <p>Kampanja „Budite naša snaga“: Cazin postaje prva lokalna zajednica u USK-u s riješenim budžetskim finansiranjem invalidskih udruženja.</p>
-            <a class="text-link text-link--small" href="#objava-1701" data-post="1701">O kampanji</a>
-          </li>
-          <li>
-            <span class="timeline__year">2026</span>
-            <p>Učešće na IV Kongresu osoba s invaliditetom BiH u Neumu.</p>
-            <a class="text-link text-link--small" href="#objava-1881" data-post="1881">Izvještaj s Kongresa</a>
-          </li>
-        </ol>
-      </div>
+      <!-- Zagovaranje i mreže kroz godine: podaci su u js/zagovaranje-data.js (uputstvo za unos je na vrhu tog fajla),
+           prikaz (tabovi po godinama, tekuća godina) pravi js/zagovaranje.js -->
+      <section class="container advocacy" id="zagovaranje" aria-labelledby="advocacy-title">
+        <div class="advocacy__head">
+          <h3 id="advocacy-title" class="subhead">Zagovaranje i mreže kroz godine</h3>
+          <p class="advocacy__intro" data-advocacy-intro></p>
+        </div>
+        <div class="adv" data-advocacy></div>
+      </section>
     </section>
 
     <!-- ============ GALERIJA ============ -->
@@ -606,6 +582,8 @@
   </dialog>
 
   <script src="js/data.js"></script>
+  <script src="js/zagovaranje-data.js"></script>
+  <script src="js/zagovaranje.js" defer></script>
   <script src="js/main.js" defer></script>
 </body>
 </html>
