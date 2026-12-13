@@ -438,9 +438,30 @@ main:focus-visible { box-shadow: none; outline: none; }
 /* ---------- Partneri ---------- */
 .partners { padding-block: 3.5rem; border-bottom: 1px solid var(--line); }
 .partners__title { font-family: var(--font-body); font-size: .85rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-soft); margin-bottom: 1.75rem; }
-.partners__list { display: grid; grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr)); border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
-.partners__list li { display: grid; place-items: center; height: 6.5rem; padding: 1rem; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); background: #fff; }
-.partners__list img { max-height: 3.6rem; width: auto; max-width: 100%; object-fit: contain; }
+/* Logotipi partnera: ujednačena visina, prirodna širina, centrirani redovi na bijeloj traci.
+   Znakovi su u redu kao riječi, pa text-wrap: balance ujednačava dužinu redova (bez usamljenog znaka u zadnjem redu). */
+.partners__list {
+  text-align: center; text-wrap: balance; font-size: 0; line-height: 0;
+  padding: 1.4rem clamp(.5rem, 2.5vw, 1.75rem); background: #fff; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+}
+.partners__list li { position: relative; display: inline-block; vertical-align: middle; margin: 1.1rem 1.6rem; }
+.partners__list img { display: block; height: 3.1rem; width: auto; max-width: min(13rem, 100%); object-fit: contain; transition: transform var(--t); }
+/* Hover: tanka akcentna linija ispod znaka (kao u meniju) i blago uvećanje */
+.partners__list li::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: -.75rem; height: 2px; background: var(--accent);
+  transform: scaleX(0); transform-origin: left; transition: transform var(--t);
+}
+@media (hover: hover) {
+  .partners__list li:hover::after { transform: scaleX(1); }
+  .partners__list li:hover img { transform: scale(1.04); }
+}
+/* Mobitel: dvije kolone, da 13 znakova ne zauzme cijeli ekran; neparni zadnji znak ide na sredinu */
+@media (max-width: 600px) {
+  .partners__list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: center; justify-items: center; gap: 1.75rem 1rem; padding: 1.75rem 1rem; }
+  .partners__list li { margin: 0; }
+  .partners__list li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  .partners__list img { height: auto; max-height: 2.6rem; max-width: 100%; }
+}
 
 /* ---------- Kontakt ---------- */
 .contact__grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(2.5rem, 6vw, 6rem); align-items: start; }

@@ -22,7 +22,7 @@ Statična stranica (HTML/CSS/JS, bez biblioteka i bez build koraka). Ovaj README
 | Arhiva objava (`#arhiva`) | 46 objava iz 2021–2024, po godinama (sklopivi `<details>`), otvaraju se u istom pregledu |
 | Aktivnosti i projekti | 5 oblasti rada i vremenska linija |
 | Galerija | 18 fotografija s alt tekstovima i uvećanim prikazom |
-| Podrška + partneri | članstvo, saradnja, donacije, logotipi partnera |
+| Podrška + partneri | članstvo, saradnja, donacije, 13 logotipa partnera |
 | Kontakt | adresa, telefon, e‑mail, karta (link) i dugmad „Pratite nas“ za Facebook i YouTube |
 | Podnožje | znak, kratki opis, linkovi, kontakt, Facebook i YouTube |
 
@@ -40,13 +40,13 @@ assets/
 
 `.htaccess` počinje tačkom, pa ga neki FTP programi i upravitelji fajlova sakrivaju. Uključite prikaz skrivenih fajlova i provjerite da je postavljen.
 
-Ne postavljati: `README.md`, `tools/`, `utica.jpg` (izvorni fajl logotipa), `.claude/`, `.gitignore`, `.nojekyll`.
+Ne postavljati: `README.md`, `tools/`, `utica.jpg` (izvorni fajl logotipa), izvorne fajlove logotipa partnera u korijenu (`Savez fbih.png`, `Vlada.svg`, `Crveni kriz.jpeg`, `Bh posta.svg`; stranica koristi njihove kopije u `assets/partneri/`), `.claude/`, `.gitignore`, `.nojekyll`.
 
 Pregled za klijenta je na GitHub Pages (repozitorij `uddcazin-preview`). `.nojekyll` služi samo tome: GitHub tada fajlove objavljuje onakve kakvi jesu. `.htaccess` (preusmjerenja) GitHub Pages ne koristi, pa se preusmjerenja mogu provjeriti tek na pravom serveru.
 
 Važno prije objave:
 
-1. **Fotografije su u projektu.** Svih 414 slika (objave, slajder, galerija, partneri; ukupno oko 47 MB) nalazi se u `assets/uploads/` i stranica ne zavisi od starog WordPressa. Folder `assets/` se postavlja cijeli.
+1. **Fotografije su u projektu.** Svih 413 slika (objave, slajder, galerija, partneri; ukupno oko 47 MB) nalazi se u `assets/uploads/`, a logotipi partnera koje je dostavilo udruženje u `assets/partneri/` i stranica ne zavisi od starog WordPressa. Folder `assets/` se postavlja cijeli.
 2. **Početna stranica.** `.htaccess` postavlja `DirectoryIndex index.html index.php`, pa se za `/` otvara nova stranica i kada WordPress ostane u istom folderu.
 3. **Stari linkovi.** `.htaccess` trajno (301) preusmjerava stare WordPress adrese na novu stranicu (vidi niže).
 
